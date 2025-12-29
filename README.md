@@ -425,4 +425,4 @@ Projet développé dans un cadre éducatif. Non destiné à un usage commercial.
 
 **Développé par Emna Belkahla, Dorra Belkahla, Houssem Messaoud et Inès Fehri**
 
-**2024-2025 - Polytech INTL**
+**2025-2026 - Polytech INTL**
