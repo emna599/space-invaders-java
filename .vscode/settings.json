@@ -1,0 +1,11 @@
+{
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-21",
+            "path": "C:\\Program Files\\Java\\jdk-21"
+        }
+    ],
+    "java.configuration.compilerCompliance": "21",
+    "java.configuration.targetPlatform": "21",
+    "java.configuration.maven.globalSettings": "C:\\Users\\LENOVO\\apache-maven-3.9.11\\conf\\settings.xml"
+}

@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "SimpleSoundGenerator",
+            "request": "launch",
+            "mainClass": "com.spaceinvaders.ui.SimpleSoundGenerator",
+            "projectName": "space-invaders"
+        },
+        {
+    "type": "java",
+    "name": "Launch SpaceInvaders",
+    "request": "launch",
+    "mainClass": "com.spaceinvaders.Main",
+    "projectName": "space-invaders",
+    "vmArgs": "--module-path \"C:/Users/LENOVO/Downloads/openjfx-21.0.9_windows-x64_bin-sdk/javafx-sdk-21.0.9/lib\" --add-modules javafx.controls,javafx.fxml,javafx.media --add-exports javafx.base/com.sun.javafx=ALL-UNNAMED"
+}
+
+    ]
+}
