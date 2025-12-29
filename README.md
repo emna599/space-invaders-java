@@ -179,7 +179,7 @@ Mise à jour automatique
 
 ```bash
 # Cloner le dépôt
-git clone https://github.com/votre-username/space-invaders-patterns.git
+git clone https://github.com/emna599/space-invaders-java.git
 cd space-invaders-patterns
 
 # Compiler et lancer
